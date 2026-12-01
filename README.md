@@ -1,23 +1,44 @@
-# Góc Nhìn Dữ Liệu – bản đã sửa
+# DataLab — Website học thuật Khoa học dữ liệu
 
-## Đã sửa
-- Đóng gói dữ liệu CSV vào `data.js`, nên website có thể đọc dữ liệu ngay cả khi mở `index.html` trực tiếp bằng `file://`.
-- Đổi tên CSV GDP và lạm phát về tên thống nhất.
-- Đổi tên PDF thành `bao-cao-python-nang-cao.pdf` đúng đường dẫn trong HTML.
-- Tách xử lý lỗi giữa dashboard ABC-27 và biểu đồ kinh tế.
-- Giữ lại các file CSV gốc trong thư mục `data/`.
+Website tĩnh giới thiệu dự án đại học, gồm trang chủ, nghiên cứu, dashboard dữ liệu, thư viện tài liệu và video bài giảng.
 
-## Cách chạy
-- Có thể mở `index.html` trực tiếp để xem dữ liệu (cần Internet để tải Chart.js từ CDN và Google Fonts).
-- Khuyến nghị dùng VS Code + Live Server.
-- Đưa toàn bộ nội dung thư mục lên GitHub Pages nếu muốn xuất bản.
+## 1. Chạy thử
+- Giải nén thư mục.
+- Mở `index.html` bằng trình duyệt.
+- Cần kết nối Internet để tải Google Fonts và Chart.js từ CDN.
 
-## Cấu trúc
-- `index.html`, `style.css`, `script.js`, `data.js`
-- `data/`: các CSV gốc
-- `videos/`: video Brownian
-- `documents/`: báo cáo PDF
+## 2. Tùy chỉnh nội dung
+- `index.html`: sửa tên dự án, nội dung nghiên cứu, thông tin nhóm, tài liệu và video.
+- `styles.css`: chỉnh màu sắc, font chữ, khoảng cách và bố cục.
+- `script.js`: thay dữ liệu biểu đồ hoặc cấu hình video.
 
+## 3. Dữ liệu CSV
+Dashboard có chức năng tải CSV. Bộ đọc mẫu lấy giá trị số đầu tiên ở mỗi dòng và bỏ qua dòng tiêu đề. Với dữ liệu nhiều cột (ví dụ bộ dữ liệu ABC-27 gồm 7 cột giá), cần điều chỉnh `parseCsv()` để chọn cột phù hợp hoặc tính toán thống kê theo đúng phương pháp nghiên cứu.
 
-## Cập nhật Python 2.3
-Dashboard ABC-27 được cập nhật theo notebook `phần 2.3.ipynb`: Module 1 (bộ lọc và điều khiển), Module 2 (bảng số liệu và thống kê mô tả), Module 3 (biểu đồ chuỗi giá và đường MA). Bộ lọc hỗ trợ 7 cột giá, khoảng ngày, MA 2–50 ngày và số dòng 10/20/50/100.
+Ví dụ cấu trúc:
+```csv
+day,value
+T01,3210
+T02,3540
+T03,3380
+```
+Số liệu đang hiển thị ban đầu chỉ là dữ liệu minh họa, không phải dữ liệu thị trường thực.
+
+## 4. Thêm tài liệu và video
+- Tạo thư mục `resources/`, đặt PDF vào đó rồi sửa các liên kết trong `index.html`.
+- Để dùng MP4, đặt video vào `videos/` và gán `const VIDEO_URL = "videos/ten-video.mp4";` trong `script.js`.
+- Để nhúng YouTube, thay khung video bằng iframe embed do YouTube cung cấp.
+
+## 5. Đưa lên GitHub Pages
+1. Tạo repository GitHub mới.
+2. Tải toàn bộ nội dung thư mục này lên repository (các tệp `index.html`, `styles.css`, `script.js` phải ở thư mục gốc).
+3. Vào **Settings → Pages**.
+4. Chọn **Deploy from a branch**, nhánh `main`, thư mục `/(root)`, sau đó Save.
+5. Chờ GitHub Pages triển khai và mở URL được cung cấp.
+
+## 6. Checklist trước khi nộp
+- Thay nội dung mẫu bằng tên đề tài, mục tiêu, phương pháp và kết quả thật.
+- Kiểm tra số liệu, đơn vị, nguồn dữ liệu và trích dẫn.
+- Thay email `contact@example.com`.
+- Thêm PDF/video thực tế; kiểm tra quyền chia sẻ.
+- Kiểm tra website trên điện thoại và máy tính.
