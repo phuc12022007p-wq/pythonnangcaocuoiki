@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Góc Nhìn Dữ Liệu – mô phỏng Brown, phân tích chứng khoán ABC-27, hồi quy tuyến tính và kinh tế Việt Nam bằng Python.">
-
   <title>Góc Nhìn Dữ Liệu | Python nâng cao</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,7 +15,6 @@
 </head>
 
 <body>
-
 <header class="topbar">
   <a class="brand" href="#home">
     <span class="brand-mark">∿</span>
@@ -39,464 +37,457 @@
 </header>
 
 <main>
+  <!-- TRANG CHỦ -->
+  <section class="hero shell" id="home">
+    <div class="hero-copy">
+      <div class="eyebrow"><i></i> PYTHON NÂNG CAO · PROJECT SHOWCASE</div>
+      <h1>Khám phá.<br><span>Phân tích.</span><br>Trực quan hóa.</h1>
 
-<!-- TRANG CHỦ -->
-<section class="hero shell" id="home">
-  <div class="hero-copy">
-    <div class="eyebrow"><i></i> PYTHON NÂNG CAO · PROJECT SHOWCASE</div>
-
-    <h1>Khám phá.<br><span>Phân tích.</span><br>Trực quan hóa.</h1>
-
-    <p class="hero-lead">
-      Biến dữ liệu thành góc nhìn có ý nghĩa thông qua mô phỏng,
-      thống kê và học máy.
-    </p>
-
-    <p class="hero-desc">
-      Một hành trình ứng dụng Python vào bốn bài toán:
-      chuyển động Brown, phân tích giá cổ phiếu,
-      hồi quy tuyến tính và kinh tế Việt Nam.
-    </p>
-
-    <div class="hero-actions">
-      <a class="btn btn-light" href="#topic-tabs">Khám phá dự án ↗</a>
-      <a class="text-link" href="#about">Về tác giả →</a>
-    </div>
-
-    <div class="hero-meta">
-      <span><b>04</b> chuyên đề</span>
-      <span><b>365</b> phiên dữ liệu</span>
-      <span><b>2026</b> báo cáo</span>
-    </div>
-  </div>
-
-  <div class="hero-art">
-    <div class="orbit orbit-one"></div>
-    <div class="orbit orbit-two"></div>
-
-    <div class="data-platform">
-      <div class="platform-top"></div>
-      <div class="tower t1"><i></i></div>
-      <div class="tower t2"><i></i></div>
-      <div class="tower t3"><i></i></div>
-      <div class="tower t4"><i></i></div>
-      <div class="tower t5"><i></i></div>
-      <div class="platform-ring"></div>
-    </div>
-
-    <div class="float-chip chip-a">DATA / 01</div>
-    <div class="float-chip chip-b">PYTHON 3.14</div>
-    <div class="spark s1">✦</div>
-    <div class="spark s2">✧</div>
-  </div>
-
-  <div class="hero-bottom">
-    <span>SCROLL TO EXPLORE</span>
-    <span class="scroll-line"></span>
-    <span>01 / 04</span>
-  </div>
-</section>
-
-<!-- TỔNG QUAN 4 CHUYÊN ĐỀ -->
-<section class="section shell" id="projects">
-  <div class="section-heading">
-    <div>
-      <div class="eyebrow dark"><i></i> PROJECT OVERVIEW</div>
-      <h2>Bốn chuyên đề.<br><span>Một góc nhìn dữ liệu.</span></h2>
-    </div>
-
-    <p class="section-intro">
-      Từ mô phỏng ngẫu nhiên đến phân tích kinh tế vĩ mô,
-      mỗi chuyên đề là một cách tiếp cận dữ liệu
-      bằng tư duy lập trình và thống kê.
-    </p>
-  </div>
-
-  <div class="project-grid">
-    <a class="project-card card-blue" href="#brownian">
-      <div class="card-top"><span>01 / SIMULATION</span><span class="round-arrow">↗</span></div>
-      <div class="mini-visual particle-visual">
-        <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-      </div>
-      <h3>Chuyển động Brown</h3>
-      <p>Mô phỏng bước ngẫu nhiên Gauss 3 chiều của ba hạt bụi trong hộp kín có biên phản xạ.</p>
-      <span class="card-foot">NumPy · Matplotlib <b>Khám phá →</b></span>
-    </a>
-
-    <a class="project-card card-lilac" href="#dashboard">
-      <div class="card-top"><span>02 / FINANCIAL DATA</span><span class="round-arrow">↗</span></div>
-      <div class="mini-visual bars-visual">
-        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-      </div>
-      <h3>Chứng khoán ABC-27</h3>
-      <p>Dashboard theo dõi 365 phiên, biến động giá, biên trần – sàn và lợi suất.</p>
-      <span class="card-foot">Pandas · Chart.js <b>Khám phá →</b></span>
-    </a>
-
-    <a class="project-card card-slate" href="#regression">
-      <div class="card-top"><span>03 / MACHINE LEARNING</span><span class="round-arrow">↗</span></div>
-      <div class="mini-visual regression-visual">
-        <i></i><i></i><i></i><i></i><i></i><i></i><span></span>
-      </div>
-      <h3>Hồi quy tuyến tính</h3>
-      <p>Khảo sát mối liên hệ giữa cholesterol, tuổi và BMI qua ba mô hình hồi quy.</p>
-      <span class="card-foot">Scikit-learn · Statistics <b>Khám phá →</b></span>
-    </a>
-
-    <a class="project-card card-teal" href="#economy">
-      <div class="card-top"><span>04 / ECONOMIC DATA</span><span class="round-arrow">↗</span></div>
-      <div class="mini-visual wave-visual">
-        <svg viewBox="0 0 240 90">
-          <path d="M0 68 C30 20 42 76 70 42 S110 10 132 52 S170 76 190 30 S220 25 240 8"/>
-          <path d="M0 78 C30 55 45 70 70 62 S110 40 132 65 S170 40 190 54 S220 50 240 40"/>
-        </svg>
-      </div>
-      <h3>Kinh tế Việt Nam</h3>
-      <p>Phân tích lạm phát và tăng trưởng GDP, so sánh các giai đoạn 1996–2024.</p>
-      <span class="card-foot">Seaborn · Data analysis <b>Khám phá →</b></span>
-    </a>
-  </div>
-</section>
-
-<!-- THANH CHỌN 4 CHUYÊN ĐỀ -->
-<section class="topic-tabs shell" id="topic-tabs" aria-label="Điều hướng chuyên đề">
-  <div class="topic-tabs-heading">
-    <span class="eyebrow dark"><i></i> EXPLORE THE PROJECT</span>
-    <h2>Bốn chuyên đề <span>phân tích dữ liệu</span></h2>
-    <p>Chọn một nội dung để xem chi tiết.</p>
-  </div>
-
-  <div class="topic-tab-list" role="tablist" aria-label="Bốn nội dung Python nâng cao">
-    <button class="topic-tab" id="tab-brownian" role="tab" aria-controls="panel-brownian" aria-selected="true" data-topic="brownian">
-      <span>01</span> Chuyển động Brown
-    </button>
-    <button class="topic-tab" id="tab-dashboard" role="tab" aria-controls="panel-dashboard" aria-selected="false" data-topic="dashboard">
-      <span>02</span> Chứng khoán ABC-27
-    </button>
-    <button class="topic-tab" id="tab-regression" role="tab" aria-controls="panel-regression" aria-selected="false" data-topic="regression">
-      <span>03</span> Hồi quy tuyến tính
-    </button>
-    <button class="topic-tab" id="tab-economy" role="tab" aria-controls="panel-economy" aria-selected="false" data-topic="economy">
-      <span>04</span> Kinh tế Việt Nam
-    </button>
-  </div>
-</section>
-
-<!-- 01: BROWNIAN MOTION -->
-<section class="feature-section" id="brownian">
-  <div class="shell feature-layout">
-    <div class="feature-copy">
-      <div class="eyebrow"><i></i> 01 — STOCHASTIC SIMULATION</div>
-      <h2>Chuyển động<br><span>Brown.</span></h2>
-
-      <p>
-        Mô phỏng ba hạt bụi chuyển động ngẫu nhiên
-        trong không gian ba chiều. Khi chạm thành hộp,
-        hạt phản xạ trở lại để luôn nằm trong miền giới hạn.
+      <p class="hero-lead">
+        Biến dữ liệu thành góc nhìn có ý nghĩa thông qua mô phỏng,
+        thống kê và học máy.
       </p>
 
-      <div class="stat-row">
-        <div><b>03</b><small>hạt bụi</small></div>
-        <div><b>3D</b><small>không gian</small></div>
-        <div><b>600</b><small>bước mô phỏng</small></div>
+      <p class="hero-desc">
+        Một hành trình ứng dụng Python vào bốn bài toán:
+        chuyển động Brown, phân tích giá cổ phiếu,
+        hồi quy tuyến tính và kinh tế Việt Nam.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-light" href="#topic-tabs">Khám phá dự án ↗</a>
+        <a class="text-link" href="#about">Về tác giả →</a>
       </div>
 
-      <a class="btn btn-outline" href="videos/brownian_simulation.mp4" target="_blank">
-        Mở video riêng ↗
+      <div class="hero-meta">
+        <span><b>04</b> chuyên đề</span>
+        <span><b>365</b> phiên dữ liệu</span>
+        <span><b>2026</b> báo cáo</span>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+      <div class="data-platform">
+        <div class="platform-top"></div>
+        <div class="tower t1"><i></i></div>
+        <div class="tower t2"><i></i></div>
+        <div class="tower t3"><i></i></div>
+        <div class="tower t4"><i></i></div>
+        <div class="tower t5"><i></i></div>
+        <div class="platform-ring"></div>
+      </div>
+      <div class="float-chip chip-a">DATA / 01</div>
+      <div class="float-chip chip-b">PYTHON 3.14</div>
+      <div class="spark s1">✦</div>
+      <div class="spark s2">✧</div>
+    </div>
+
+    <div class="hero-bottom">
+      <span>SCROLL TO EXPLORE</span>
+      <span class="scroll-line"></span>
+      <span>01 / 04</span>
+    </div>
+  </section>
+
+  <!-- TỔNG QUAN -->
+  <section class="section shell" id="projects">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow dark"><i></i> PROJECT OVERVIEW</div>
+        <h2>Bốn chuyên đề.<br><span>Một góc nhìn dữ liệu.</span></h2>
+      </div>
+      <p class="section-intro">
+        Từ mô phỏng ngẫu nhiên đến phân tích kinh tế vĩ mô,
+        mỗi chuyên đề là một cách tiếp cận dữ liệu
+        bằng tư duy lập trình và thống kê.
+      </p>
+    </div>
+
+    <div class="project-grid">
+      <a class="project-card card-blue" href="#brownian">
+        <div class="card-top"><span>01 / SIMULATION</span><span class="round-arrow">↗</span></div>
+        <div class="mini-visual particle-visual">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <h3>Chuyển động Brown</h3>
+        <p>Mô phỏng bước ngẫu nhiên Gauss 3 chiều của ba hạt bụi trong hộp kín có biên phản xạ.</p>
+        <span class="card-foot">NumPy · Matplotlib <b>Khám phá →</b></span>
+      </a>
+
+      <a class="project-card card-lilac" href="#dashboard">
+        <div class="card-top"><span>02 / FINANCIAL DATA</span><span class="round-arrow">↗</span></div>
+        <div class="mini-visual bars-visual">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <h3>Chứng khoán ABC-27</h3>
+        <p>Dashboard theo dõi 365 phiên, biến động giá, biên trần – sàn và lợi suất.</p>
+        <span class="card-foot">Pandas · Chart.js <b>Khám phá →</b></span>
+      </a>
+
+      <a class="project-card card-slate" href="#regression">
+        <div class="card-top"><span>03 / MACHINE LEARNING</span><span class="round-arrow">↗</span></div>
+        <div class="mini-visual regression-visual">
+          <i></i><i></i><i></i><i></i><i></i><i></i><span></span>
+        </div>
+        <h3>Hồi quy tuyến tính</h3>
+        <p>Khảo sát mối liên hệ giữa cholesterol, tuổi và BMI qua ba mô hình hồi quy.</p>
+        <span class="card-foot">Scikit-learn · Statistics <b>Khám phá →</b></span>
+      </a>
+
+      <a class="project-card card-teal" href="#economy">
+        <div class="card-top"><span>04 / ECONOMIC DATA</span><span class="round-arrow">↗</span></div>
+        <div class="mini-visual wave-visual">
+          <svg viewBox="0 0 240 90">
+            <path d="M0 68 C30 20 42 76 70 42 S110 10 132 52 S170 76 190 30 S220 25 240 8"/>
+            <path d="M0 78 C30 55 45 70 70 62 S110 40 132 65 S170 40 190 54 S220 50 240 40"/>
+          </svg>
+        </div>
+        <h3>Kinh tế Việt Nam</h3>
+        <p>Phân tích lạm phát và tăng trưởng GDP, so sánh các giai đoạn 1996–2024.</p>
+        <span class="card-foot">Seaborn · Data analysis <b>Khám phá →</b></span>
       </a>
     </div>
+  </section>
 
-    <div class="video-panel">
-      <div class="panel-label">
-        <span>LIVE SIMULATION / VIDEO</span>
-        <span class="live-dot">● VIDEO</span>
-      </div>
-
-      <video controls preload="metadata">
-        <source src="videos/brownian_simulation.mp4" type="video/mp4">
-        Trình duyệt không hỗ trợ video.
-      </video>
-
-      <div class="video-caption">
-        <span>Quỹ đạo hạt trong hộp phản xạ</span>
-        <span>MP4 · 30 FPS · 20 giây</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 02: DASHBOARD ABC-27 -->
-<section class="section shell" id="dashboard">
-  <div class="section-heading">
-    <div>
-      <div class="eyebrow dark"><i></i> 02 — FINANCIAL DASHBOARD · PYTHON 2.3</div>
-      <h2>Phân tích tương tác<br><span>ABC-27.</span></h2>
+  <!-- ĐIỀU HƯỚNG TAB -->
+  <section class="topic-tabs shell" id="topic-tabs" aria-label="Điều hướng chuyên đề">
+    <div class="topic-tabs-heading">
+      <span class="eyebrow dark"><i></i> EXPLORE THE PROJECT</span>
+      <h2>Bốn chuyên đề <span>phân tích dữ liệu</span></h2>
+      <p>Chọn một nội dung để xem chi tiết.</p>
     </div>
 
-    <p class="section-intro">
-      Phiên bản 2.3 xây dựng dashboard theo cấu trúc IPyWidgets gồm ba module:
-      bộ lọc và điều khiển, bảng số liệu thống kê, và biểu đồ giá cùng đường trung bình động.
-    </p>
+    <div class="topic-tab-list" role="tablist" aria-label="Bốn nội dung Python nâng cao">
+      <button class="topic-tab" id="tab-brownian" role="tab" aria-controls="panel-brownian" aria-selected="true" data-topic="brownian">
+        <span>01</span> Chuyển động Brown
+      </button>
+      <button class="topic-tab" id="tab-dashboard" role="tab" aria-controls="panel-dashboard" aria-selected="false" data-topic="dashboard">
+        <span>02</span> Chứng khoán ABC-27
+      </button>
+      <button class="topic-tab" id="tab-regression" role="tab" aria-controls="panel-regression" aria-selected="false" data-topic="regression">
+        <span>03</span> Hồi quy tuyến tính
+      </button>
+      <button class="topic-tab" id="tab-economy" role="tab" aria-controls="panel-economy" aria-selected="false" data-topic="economy">
+        <span>04</span> Kinh tế Việt Nam
+      </button>
+    </div>
+  </section>
 
-    <a class="text-link" href="documents/phan-2.3.ipynb" download>Tải notebook Python 2.3 ↗</a>
-  </div>
+  <!-- 01 BROWNIAN -->
+  <section class="feature-section" id="brownian">
+    <div class="shell feature-layout">
+      <div class="feature-copy">
+        <div class="eyebrow"><i></i> 01 — STOCHASTIC SIMULATION</div>
+        <h2>Chuyển động<br><span>Brown.</span></h2>
+        <p>
+          Mô phỏng ba hạt bụi chuyển động ngẫu nhiên
+          trong không gian ba chiều. Khi chạm thành hộp,
+          hạt phản xạ trở lại để luôn nằm trong miền giới hạn.
+        </p>
 
-  <div class="dashboard-wrap v23-dashboard">
-    <div class="dashboard-head">
+        <div class="stat-row">
+          <div><b>03</b><small>hạt bụi</small></div>
+          <div><b>3D</b><small>không gian</small></div>
+          <div><b>600</b><small>bước mô phỏng</small></div>
+        </div>
+
+        <a class="btn btn-outline" href="videos/brownian_simulation.mp4" target="_blank">
+          Mở video riêng ↗
+        </a>
+      </div>
+
+      <div class="video-panel">
+        <div class="panel-label">
+          <span>LIVE SIMULATION / VIDEO</span>
+          <span class="live-dot">● VIDEO</span>
+        </div>
+        <video controls preload="metadata">
+          <source src="videos/brownian_simulation.mp4" type="video/mp4">
+          Trình duyệt không hỗ trợ video.
+        </video>
+        <div class="video-caption">
+          <span>Quỹ đạo hạt trong hộp phản xạ</span>
+          <span>MP4 · 30 FPS · 20 giây</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 ABC-27 -->
+  <section class="section shell" id="dashboard">
+    <div class="section-heading">
       <div>
-        <span class="tiny-label">INTERACTIVE DATA WORKSPACE</span>
-        <h3>ABC-27 <span class="market-tag">PYTHON 2.3 · 365 NGÀY</span></h3>
+        <div class="eyebrow dark"><i></i> 02 — FINANCIAL DASHBOARD · PYTHON 2.3</div>
+        <h2>Phân tích tương tác<br><span>ABC-27.</span></h2>
       </div>
-      <div class="v23-summary" id="filterSummary">Đang hiển thị toàn bộ dữ liệu</div>
+      <p class="section-intro">
+        Phiên bản 2.3 xây dựng dashboard theo cấu trúc IPyWidgets gồm ba module:
+        bộ lọc và điều khiển, bảng số liệu thống kê, và biểu đồ giá cùng đường trung bình động.
+      </p>
+      <a class="text-link" href="documents/phan-2.3.ipynb" download>Tải notebook Python 2.3 ↗</a>
     </div>
 
-    <section class="v23-module">
-      <div class="v23-module-title">
-        <span class="v23-number">01</span>
+    <div class="dashboard-wrap v23-dashboard">
+      <div class="dashboard-head">
         <div>
-          <span class="tiny-label">MODULE 1</span>
-          <h3>Bộ lọc &amp; điều khiển</h3>
-          <p>Chọn cột giá, chu kỳ trung bình động và khoảng thời gian phân tích.</p>
+          <span class="tiny-label">INTERACTIVE DATA WORKSPACE</span>
+          <h3>ABC-27 <span class="market-tag">PYTHON 2.3 · 365 NGÀY</span></h3>
         </div>
+        <div class="v23-summary" id="filterSummary">Đang hiển thị toàn bộ dữ liệu</div>
       </div>
 
-      <div class="v23-controls-grid">
-        <label>Chỉ số phân tích
-          <select id="stockColumn">
-            <option value="0">Giá_1</option><option value="1">Giá_2</option>
-            <option value="2">Giá_3</option><option value="3">Giá_4</option>
-            <option value="4">Giá_5</option><option value="5">Giá_6</option>
-            <option value="6">Giá_7</option>
-          </select>
-        </label>
-
-        <label>Chu kỳ MA: <output id="maValue">10</output> ngày
-          <input id="maPeriod" type="range" min="2" max="50" value="10">
-          <span class="range-hint"><span>2 ngày</span><span>50 ngày</span></span>
-        </label>
-
-        <label>Số dòng hiển thị
-          <select id="rowsLimit">
-            <option value="10" selected>10 dòng</option>
-            <option value="20">20 dòng</option>
-            <option value="50">50 dòng</option>
-            <option value="100">100 dòng</option>
-          </select>
-        </label>
-
-        <label>Từ ngày <input type="date" id="dateStart" value="2024-01-01"></label>
-        <label>Đến ngày <input type="date" id="dateEnd" value="2024-12-30"></label>
-      </div>
-
-      <div class="v23-actions">
-        <button class="btn btn-calc" id="applyStockFilter" type="button">Áp dụng bộ lọc <span>→</span></button>
-        <button class="v23-reset" id="resetStockFilter" type="button">↺ Đặt lại</button>
-        <span id="stockFilterMessage" aria-live="polite"></span>
-      </div>
-    </section>
-
-    <section class="v23-module">
-      <div class="v23-module-title">
-        <span class="v23-number">02</span>
-        <div>
-          <span class="tiny-label">MODULE 2</span>
-          <h3>Bảng số liệu &amp; thống kê</h3>
-          <p>Bảng hiển thị ngày, chỉ số được chọn, MA và thống kê mô tả của khoảng dữ liệu lọc.</p>
-        </div>
-      </div>
-
-      <div class="v23-stat-grid">
-        <div class="v23-stat"><span>Số quan sát</span><b id="statCount">—</b></div>
-        <div class="v23-stat"><span>Trung bình</span><b id="statMean">—</b></div>
-        <div class="v23-stat"><span>Độ lệch chuẩn</span><b id="statStd">—</b></div>
-        <div class="v23-stat"><span>Giá trị nhỏ nhất</span><b id="statMin">—</b></div>
-        <div class="v23-stat"><span>Trung vị</span><b id="statMedian">—</b></div>
-        <div class="v23-stat"><span>Giá trị lớn nhất</span><b id="statMax">—</b></div>
-      </div>
-
-      <div class="data-table-card v23-table-card">
-        <div class="table-heading">
+      <section class="v23-module">
+        <div class="v23-module-title">
+          <span class="v23-number">01</span>
           <div>
-            <b id="stockTableTitle">Bảng dữ liệu ABC-27</b>
-            <small id="stockTableSubtitle">10 dòng đầu tiên trong khoảng đã chọn</small>
+            <span class="tiny-label">MODULE 1</span>
+            <h3>Bộ lọc &amp; điều khiển</h3>
+            <p>Chọn cột giá, chu kỳ trung bình động và khoảng thời gian phân tích.</p>
           </div>
-          <span class="tiny-label" id="stockRecordCount">365 RECORDS</span>
         </div>
 
-        <div class="table-scroll">
-          <table>
-            <thead>
-              <tr><th>Ngày</th><th id="selectedMetricHeading">Giá_1</th><th id="maHeading">MA (10)</th></tr>
-            </thead>
-            <tbody id="stockTable"></tbody>
-          </table>
+        <div class="v23-controls-grid">
+          <label>Chỉ số phân tích
+            <select id="stockColumn">
+              <option value="0">Giá_1</option>
+              <option value="1">Giá_2</option>
+              <option value="2">Giá_3</option>
+              <option value="3">Giá_4</option>
+              <option value="4">Giá_5</option>
+              <option value="5">Giá_6</option>
+              <option value="6">Giá_7</option>
+            </select>
+          </label>
+
+          <label>Chu kỳ MA: <output id="maValue">10</output> ngày
+            <input id="maPeriod" type="range" min="2" max="50" value="10">
+            <span class="range-hint"><span>2 ngày</span><span>50 ngày</span></span>
+          </label>
+
+          <label>Số dòng hiển thị
+            <select id="rowsLimit">
+              <option value="10" selected>10 dòng</option>
+              <option value="20">20 dòng</option>
+              <option value="50">50 dòng</option>
+              <option value="100">100 dòng</option>
+            </select>
+          </label>
+
+          <label>Từ ngày <input type="date" id="dateStart" value="2024-01-01"></label>
+          <label>Đến ngày <input type="date" id="dateEnd" value="2024-12-30"></label>
+        </div>
+
+        <div class="v23-actions">
+          <button class="btn btn-calc" id="applyStockFilter" type="button">Áp dụng bộ lọc <span>→</span></button>
+          <button class="v23-reset" id="resetStockFilter" type="button">↺ Đặt lại</button>
+          <span id="stockFilterMessage" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <section class="v23-module">
+        <div class="v23-module-title">
+          <span class="v23-number">02</span>
+          <div>
+            <span class="tiny-label">MODULE 2</span>
+            <h3>Bảng số liệu &amp; thống kê</h3>
+            <p>Bảng hiển thị ngày, chỉ số được chọn, MA và thống kê mô tả của khoảng dữ liệu lọc.</p>
+          </div>
+        </div>
+
+        <div class="v23-stat-grid">
+          <div class="v23-stat"><span>Số quan sát</span><b id="statCount">—</b></div>
+          <div class="v23-stat"><span>Trung bình</span><b id="statMean">—</b></div>
+          <div class="v23-stat"><span>Độ lệch chuẩn</span><b id="statStd">—</b></div>
+          <div class="v23-stat"><span>Giá trị nhỏ nhất</span><b id="statMin">—</b></div>
+          <div class="v23-stat"><span>Trung vị</span><b id="statMedian">—</b></div>
+          <div class="v23-stat"><span>Giá trị lớn nhất</span><b id="statMax">—</b></div>
+        </div>
+
+        <div class="data-table-card v23-table-card">
+          <div class="table-heading">
+            <div>
+              <b id="stockTableTitle">Bảng dữ liệu ABC-27</b>
+              <small id="stockTableSubtitle">10 dòng đầu tiên trong khoảng đã chọn</small>
+            </div>
+            <span class="tiny-label" id="stockRecordCount">365 RECORDS</span>
+          </div>
+
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Ngày</th>
+                  <th id="selectedMetricHeading">Giá_1</th>
+                  <th id="maHeading">MA (10)</th>
+                </tr>
+              </thead>
+              <tbody id="stockTable"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="v23-module">
+        <div class="v23-module-title">
+          <span class="v23-number">03</span>
+          <div>
+            <span class="tiny-label">MODULE 3</span>
+            <h3>Biểu đồ trực quan hóa</h3>
+            <p>So sánh chuỗi giá đã chọn với đường trung bình động MA.</p>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-title">
+            <div>
+              <b id="stockChartTitle">Biến động Giá_1 và đường MA</b>
+              <small>Chuỗi giá theo ngày · Dữ liệu ABC-27</small>
+            </div>
+            <span class="chart-legend"><i></i> Giá <i class="legend-ma"></i> MA</span>
+          </div>
+          <div class="chart-canvas"><canvas id="stockChart"></canvas></div>
+        </div>
+
+        <p class="data-note">
+          Ghi chú: ngày được gán liên tục từ 01/01/2024 theo cách thiết lập trong notebook.
+          Các cột được giữ nguyên tên Giá_1 đến Giá_7; không tự diễn giải thành OHLC.
+        </p>
+      </section>
+    </div>
+  </section>
+
+  <!-- 03 HỒI QUY -->
+  <section class="regression-section" id="regression">
+    <div class="shell regression-layout">
+      <div class="regression-copy">
+        <div class="eyebrow"><i></i> 03 — LINEAR REGRESSION</div>
+        <h2>Hiểu mối liên hệ<br><span>qua mô hình.</span></h2>
+        <p>
+          Ba mô hình hồi quy được xây dựng để dự đoán cholesterol theo tuổi,
+          BMI và kết hợp cả hai biến. Kết quả báo cáo cho thấy tuổi là biến
+          giải thích mạnh nhất trong bộ dữ liệu 18 quan sát.
+        </p>
+
+        <div class="model-list">
+          <div>
+            <span>01</span>
+            <p><b>Cholesterol ~ Tuổi</b><small>R² = 0,8775 · LOO-CV = 0,8484</small></p>
+          </div>
+          <div>
+            <span>02</span>
+            <p><b>Cholesterol ~ BMI</b><small>R² = 0,4808 · LOO-CV = 0,3395</small></p>
+          </div>
+          <div>
+            <span>03</span>
+            <p><b>Tuổi + BMI</b><small>R² = 0,8815 · LOO-CV = 0,8206</small></p>
+          </div>
         </div>
       </div>
-    </section>
 
-    <section class="v23-module">
-      <div class="v23-module-title">
-        <span class="v23-number">03</span>
-        <div>
-          <span class="tiny-label">MODULE 3</span>
-          <h3>Biểu đồ trực quan hóa</h3>
-          <p>So sánh chuỗi giá đã chọn với đường trung bình động MA.</p>
+      <div class="calculator">
+        <div class="calc-head">
+          <div><span class="tiny-label">INTERACTIVE WIDGET</span><h3>Ước tính BMI &amp; cholesterol</h3></div>
+          <span class="calc-icon">∑</span>
         </div>
-      </div>
 
-      <div class="chart-card">
+        <div class="form-grid">
+          <label>Chiều cao (cm)<input id="height" type="number" value="170"></label>
+          <label>Cân nặng (kg)<input id="weight" type="number" value="65"></label>
+          <label class="full">Tuổi<input id="age" type="number" value="35"></label>
+        </div>
+
+        <button class="btn btn-calc" id="calculate">Tính toán →</button>
+
+        <div class="calc-result">
+          <div><small>CHỈ SỐ BMI</small><b id="bmiResult">22,49</b><span id="bmiClass">Bình thường</span></div>
+          <div><small>CHOLESTEROL DỰ ĐOÁN</small><b id="cholResult">3,10</b><span>mmol/L · mô hình 2 biến</span></div>
+        </div>
+
+        <p class="calc-note" id="calcNote">
+          Công thức theo mô hình báo cáo:
+          0,4555 + 0,0541 × tuổi + 0,0334 × BMI.
+          Đây là kết quả minh họa học thuật, không phải chẩn đoán y khoa.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 KINH TẾ -->
+  <section class="section shell" id="economy">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow dark"><i></i> 04 — VIETNAM ECONOMY</div>
+        <h2>Kinh tế Việt Nam<br><span>qua những con số.</span></h2>
+      </div>
+      <p class="section-intro">
+        Ghép dữ liệu tăng trưởng GDP và lạm phát theo năm.
+        Phần giao nhau của hai chuỗi gồm 29 năm, từ 1996 đến 2024.
+      </p>
+    </div>
+
+    <div class="economy-grid">
+      <div class="economy-chart">
         <div class="chart-title">
-          <div>
-            <b id="stockChartTitle">Biến động Giá_1 và đường MA</b>
-            <small>Chuỗi giá theo ngày · Dữ liệu ABC-27</small>
-          </div>
-          <span class="chart-legend"><i></i> Giá <i class="legend-ma"></i> MA</span>
+          <div><b>GDP và lạm phát</b><small>Việt Nam · 1996–2024</small></div>
+          <span class="tiny-label">ANNUAL %</span>
         </div>
-        <div class="chart-canvas"><canvas id="stockChart"></canvas></div>
+        <div class="chart-canvas"><canvas id="economyChart"></canvas></div>
       </div>
 
-      <p class="data-note">
-        Ghi chú: ngày được gán liên tục từ 01/01/2024 theo cách thiết lập trong notebook.
-        Các cột được giữ nguyên tên Giá_1 đến Giá_7; không tự diễn giải thành OHLC.
-      </p>
-    </section>
-  </div>
-</section>
+      <div class="economy-insights">
+        <div class="insight"><span>1996–2007</span><b>4,75%</b><small>Lạm phát trung bình</small><p>GDP trung bình 6,96%.</p></div>
+        <div class="insight highlight"><span>2008–2012</span><b>13,36%</b><small>Lạm phát trung bình</small><p>GDP trung bình 5,88%.</p></div>
+        <div class="insight"><span>2013–2019</span><b>3,40%</b><small>Lạm phát trung bình</small><p>GDP trung bình 6,79%.</p></div>
+        <div class="insight"><span>2020–2024</span><b>3,02%</b><small>Lạm phát trung bình</small><p>GDP chịu tác động lớn từ COVID-19.</p></div>
+      </div>
+    </div>
 
-<!-- 03: HỒI QUY TUYẾN TÍNH -->
-<section class="regression-section" id="regression">
-  <div class="shell regression-layout">
-    <div class="regression-copy">
-      <div class="eyebrow"><i></i> 03 — LINEAR REGRESSION</div>
-      <h2>Hiểu mối liên hệ<br><span>qua mô hình.</span></h2>
+    <p class="data-note">
+      Tương quan Pearson giữa lạm phát và tăng trưởng GDP cùng năm là −0,023 (p = 0,906).
+      Tương quan gần 0 không chứng minh quan hệ nhân quả.
+    </p>
+  </section>
 
+  <!-- KẾT LUẬN -->
+  <section class="closing">
+    <div class="shell closing-inner">
+      <div>
+        <div class="eyebrow"><i></i> FROM DATA TO INSIGHT</div>
+        <h2>Dữ liệu kể chuyện.<br><span>Python giúp ta lắng nghe.</span></h2>
+      </div>
+      <a class="btn btn-light" href="documents/bao-cao-python-nang-cao.pdf" target="_blank">
+        Đọc báo cáo đầy đủ ↗
+      </a>
+    </div>
+  </section>
+
+  <!-- TÁC GIẢ -->
+  <section class="about-section shell" id="about">
+    <div class="about-avatar">P<span>.</span></div>
+
+    <div class="about-copy">
+      <div class="eyebrow dark"><i></i> ABOUT THE AUTHOR</div>
+      <h2>Huỳnh Thanh Phúc</h2>
       <p>
-        Ba mô hình hồi quy được xây dựng để dự đoán cholesterol theo tuổi,
-        BMI và kết hợp cả hai biến. Kết quả báo cáo cho thấy tuổi là biến
-        giải thích mạnh nhất trong bộ dữ liệu 18 quan sát.
+        Sinh viên lớp 25CKDL · Khoa Toán – Lý<br>
+        Trường Đại học Sư phạm – Đại học Đà Nẵng
       </p>
-
-      <div class="model-list">
-        <div>
-          <span>01</span>
-          <p><b>Cholesterol ~ Tuổi</b><small>R² = 0,8775 · LOO-CV = 0,8484</small></p>
-        </div>
-        <div>
-          <span>02</span>
-          <p><b>Cholesterol ~ BMI</b><small>R² = 0,4808 · LOO-CV = 0,3395</small></p>
-        </div>
-        <div>
-          <span>03</span>
-          <p><b>Tuổi + BMI</b><small>R² = 0,8815 · LOO-CV = 0,8206</small></p>
-        </div>
+      <div class="about-tags">
+        <span>Python nâng cao</span>
+        <span>Năm học 2025–2026</span>
+        <span>Đà Nẵng · 2026</span>
       </div>
     </div>
 
-    <div class="calculator">
-      <div class="calc-head">
-        <div><span class="tiny-label">INTERACTIVE WIDGET</span><h3>Ước tính BMI & cholesterol</h3></div>
-        <span class="calc-icon">∑</span>
-      </div>
-
-      <div class="form-grid">
-        <label>Chiều cao (cm)<input id="height" type="number" value="170"></label>
-        <label>Cân nặng (kg)<input id="weight" type="number" value="65"></label>
-        <label class="full">Tuổi<input id="age" type="number" value="35"></label>
-      </div>
-
-      <button class="btn btn-calc" id="calculate">Tính toán →</button>
-
-      <div class="calc-result">
-        <div><small>CHỈ SỐ BMI</small><b id="bmiResult">22,49</b><span id="bmiClass">Bình thường</span></div>
-        <div><small>CHOLESTEROL DỰ ĐOÁN</small><b id="cholResult">3,10</b><span>mmol/L · mô hình 2 biến</span></div>
-      </div>
-
-      <p class="calc-note" id="calcNote">
-        Công thức theo mô hình báo cáo:
-        0,4555 + 0,0541 × tuổi + 0,0334 × BMI.
-        Đây là kết quả minh họa học thuật, không phải chẩn đoán y khoa.
-      </p>
+    <div class="about-contact">
+      <span class="tiny-label">ACADEMIC PROJECT</span>
+      <b>Mô phỏng &amp; phân tích dữ liệu</b>
+      <p>Giảng viên hướng dẫn<br><strong>Phan Trần Đức Minh</strong></p>
+      <a href="documents/bao-cao-python-nang-cao.pdf" target="_blank">Mở tài liệu PDF ↗</a>
     </div>
-  </div>
-</section>
-
-<!-- 04: KINH TẾ VIỆT NAM -->
-<section class="section shell" id="economy">
-  <div class="section-heading">
-    <div>
-      <div class="eyebrow dark"><i></i> 04 — VIETNAM ECONOMY</div>
-      <h2>Kinh tế Việt Nam<br><span>qua những con số.</span></h2>
-    </div>
-
-    <p class="section-intro">
-      Ghép dữ liệu tăng trưởng GDP và lạm phát theo năm.
-      Phần giao nhau của hai chuỗi gồm 29 năm, từ 1996 đến 2024.
-    </p>
-  </div>
-
-  <div class="economy-grid">
-    <div class="economy-chart">
-      <div class="chart-title">
-        <div><b>GDP và lạm phát</b><small>Việt Nam · 1996–2024</small></div>
-        <span class="tiny-label">ANNUAL %</span>
-      </div>
-      <div class="chart-canvas"><canvas id="economyChart"></canvas></div>
-    </div>
-
-    <div class="economy-insights">
-      <div class="insight"><span>1996–2007</span><b>4,75%</b><small>Lạm phát trung bình</small><p>GDP trung bình 6,96%.</p></div>
-      <div class="insight highlight"><span>2008–2012</span><b>13,36%</b><small>Lạm phát trung bình</small><p>GDP trung bình 5,88%.</p></div>
-      <div class="insight"><span>2013–2019</span><b>3,40%</b><small>Lạm phát trung bình</small><p>GDP trung bình 6,79%.</p></div>
-      <div class="insight"><span>2020–2024</span><b>3,02%</b><small>Lạm phát trung bình</small><p>GDP chịu tác động lớn từ COVID-19.</p></div>
-    </div>
-  </div>
-
-  <p class="data-note">
-    Tương quan Pearson giữa lạm phát và tăng trưởng GDP cùng năm là −0,023 (p = 0,906).
-    Tương quan gần 0 không chứng minh quan hệ nhân quả.
-  </p>
-</section>
-
-<!-- KẾT LUẬN -->
-<section class="closing">
-  <div class="shell closing-inner">
-    <div>
-      <div class="eyebrow"><i></i> FROM DATA TO INSIGHT</div>
-      <h2>Dữ liệu kể chuyện.<br><span>Python giúp ta lắng nghe.</span></h2>
-    </div>
-
-    <a class="btn btn-light" href="documents/bao-cao-python-nang-cao.pdf" target="_blank">
-      Đọc báo cáo đầy đủ ↗
-    </a>
-  </div>
-</section>
-
-<!-- TÁC GIẢ -->
-<section class="about-section shell" id="about">
-  <div class="about-avatar">P<span>.</span></div>
-
-  <div class="about-copy">
-    <div class="eyebrow dark"><i></i> ABOUT THE AUTHOR</div>
-    <h2>Huỳnh Thanh Phúc</h2>
-    <p>
-      Sinh viên lớp 25CKDL · Khoa Toán – Tin<br>
-      Trường Đại học Sư phạm – Đại học Đà Nẵng
-    </p>
-    <div class="about-tags">
-      <span>Python nâng cao</span>
-      <span>Năm học 2025–2026</span>
-      <span>Đà Nẵng · 2026</span>
-    </div>
-  </div>
-
-  <div class="about-contact">
-    <span class="tiny-label">ACADEMIC PROJECT</span>
-    <b>Mô phỏng & phân tích dữ liệu</b>
-    <p>Giảng viên hướng dẫn<br><strong>Phan Trần Đức Minh</strong></p>
-    <a href="documents/bao-cao-python-nang-cao.pdf" target="_blank">Mở tài liệu PDF ↗</a>
-  </div>
-</section>
-
+  </section>
 </main>
 
 <footer>
@@ -512,6 +503,5 @@
 
 <script src="data.js"></script>
 <script src="script.js"></script>
-
 </body>
 </html>
